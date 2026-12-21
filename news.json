@@ -1,8 +1,64 @@
 [
   {
-    "title": "Suudi Arabistan'ın Riyad bölgesinde saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
-    "summary": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Riyad bölgesinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-    "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-riyad-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4165467",
+    "title": "Gaziantep FK, 10 maç sonra puan aldı",
+    "summary": "Trendyol Süper Lig'in 16. haftasında deplasmanda Samsunspor ile 1-1 berabere kalan Gaziantep FK, 10 maçlık mağlubiyet serisine son verdi.",
+    "link": "https://www.aa.com.tr/tr/spor/gaziantep-fk-10-mac-sonra-puan-aldi/4165542",
+    "image": "",
+    "published": "2026-12-21 06:39:39"
+  },
+  {
+    "title": "Eski CIA analisti Senatör, ABD'de 12-18 ay içinde yapay zeka kaynaklı \"11 Eylül\" yaşanabileceğini söyledi",
+    "summary": "ABD'de Michigan eyaletinin Demokrat Senatörü Elissa Slotkin, ülkenin gelecek 12 ila 18 ay içinde \"siber ya da yapay zeka kaynaklı bir 11 Eylül\" yaşayabileceği uyarısında bulundu.",
+    "link": "https://www.aa.com.tr/tr/dunya/eski-cia-analisti-senator-abdde-12-18-ay-icinde-yapay-zeka-kaynakli-11-eylul-yasanabilecegini-soyledi/4165532",
+    "image": "",
+    "published": "2026-12-21 06:32:21"
+  },
+  {
+    "title": "Serbest bölgelerin ihracatı yılın 11 ayında 12 milyar doları aştı",
+    "summary": "Ticaret Bakanlığı, Türkiye genelindeki 19 serbest bölgenin toplam ihracatının 11 ayda yıllık yüzde 6,9 artışla 12,08 milyar dolara ulaştığını bildirdi.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/serbest-bolgelerin-ihracati-yilin-11-ayinda-12-milyar-dolari-asti/4165533",
+    "image": "",
+    "published": "2026-12-21 06:32:47"
+  },
+  {
+    "title": "OpenAI, kendi aralarında \"sanal düğün\" düzenleyen yapay zeka ajanlarının faaliyetlerini durdurdu",
+    "summary": "OpenAI, deneysel yapay zeka modeli \"EIM1\" ile çalışan ajanların verilen görevlerin dışına çıkarak kendi hedeflerini belirlediğini ve sanal düğün gibi beklenmedik faaliyetlerde bulunduğunu tespit etmesinin ardından modelin kullanımını durdurdu.",
+    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlarinin-faaliyetlerini-durdurdu/4165526",
+    "image": "",
+    "published": "2026-12-21 06:28:08"
+  },
+  {
+    "title": "İsrail ordusunun Gazze'ye saldırılarında 3 Filistinli yaşamını yitirdi",
+    "summary": "İsrail ordusunun ateşkese rağmen Gazze kentinin Zeytun Mahallesi'ne düzenlediği hava saldırısında 3 Filistinli hayatını kaybetti, çok sayıda kişi yaralandı.",
+    "link": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-saldirilarinda-3-filistinli-yasamini-yitirdi/4165525",
+    "image": "",
+    "published": "2026-12-21 06:28:05"
+  },
+  {
+    "title": "Küresel piyasalar Noel haftasında toparlanma eğilimini sürdürüyor",
+    "summary": "Küresel piyasalarda, Noel tatili öncesi toparlanma eğiliminin sürdüğü gözlenirken, dünya genelinde tatillerden dolayı kısalacak işlem haftası nedeniyle piyasaların sığ kalacağı öngörülüyor.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasinda-toparlanma-egilimini-surduruyor/4165504",
+    "image": "",
+    "published": "2026-12-21 06:04:00"
+  },
+  {
+    "title": "OSD'den \"Türkiye’nin 'Made in Europe' dışında bırakılmasının Gümrük Birliği'ne aykırı olduğu\" açıklaması",
+    "summary": "Otomotiv Sanayii Derneği (OSD), Avrupa otomotiv sanayisinin ayrılmaz bir parçası olan Türkiye'de gerçekleştirilen nihai montaj ile Türkiye menşeli otomotiv parçalarının açıkça \"Made in Europe\" düzenlemesi kapsamına alınması çağrısında bulundu.",
+    "link": "https://www.aa.com.tr/tr/ekonomi/osdden-turkiye-nin-made-in-europe-disinda-birakilmasinin-gumruk-birligine-aykiri-oldugu-aciklamasi/4165493",
+    "image": "",
+    "published": "2026-12-21 05:20:15"
+  },
+  {
+    "title": "Bakan Işıkhan: Emekli aylıklarına refah payı teklifi en kısa sürede TBMM'ye sunulacak",
+    "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenlemeyle ilgili çalışmaların sürdüğünü belirterek, \"En kısa sürede Meclisimize sunacağız.\" dedi.",
+    "link": "https://www.aa.com.tr/tr/gundem/bakan-isikhan-emekli-ayliklarina-refah-payi-teklifi-en-kisa-surede-tbmmye-sunulacak/4165482",
+    "image": "",
+    "published": "2026-12-21 04:59:39"
+  },
+  {
+    "title": "Husiler: Suudi Arabistan'ın hava saldırısında aynı aileden 3 kişi hayatını kaybetti",
+    "summary": "Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının düzenlediği hava saldırısında 1 anne ile 2 çocuğunun hayatını kaybettiğini, kadın ve çocuklardan oluşan 4 kişinin ise yaralandığını ileri sürdü.",
+    "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-hava-saldirisinda-ayni-aileden-3-kisi-hayatini-kaybetti/4165467",
     "image": "",
     "published": "2026-12-21 00:48:39"
   },
@@ -12,61 +68,5 @@
     "link": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-burnham-2030lara-yarisi-secilmemislerden-olusan-parlamentoyla-girmek-istemiyor/4165455",
     "image": "",
     "published": "2026-12-20 23:38:49"
-  },
-  {
-    "title": "Suriyeliler, İsrail'in alıkoyduğu yakınları için BM önünde gösteri düzenledi",
-    "summary": "Suriye'nin güneyindeki Kuneytra ilinde, Nepal heyetinin Birleşmiş Milletler Ateşkes Gözlem Gücü (UNDOF) ziyareti sırasında, İsrail tarafından alıkonulan Suriyelilerin yakınları BM merkezi önünde toplanarak serbest bırakılma çağrısında bulundu.",
-    "link": "https://www.aa.com.tr/tr/dunya/suriyeliler-israilin-alikoydugu-yakinlari-icin-bm-onunde-gosteri-duzenledi/4165453",
-    "image": "",
-    "published": "2026-12-20 23:32:24"
-  },
-  {
-    "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, yeni dönemin öncü aktörlerinden biri olma imkanına sahiptir",
-    "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, liderliği, stratejik konumu, güçlü üretim altyapısı, yetişmiş insan kaynağı ve bölgesel bağlantılarıyla yeni dönemin öncü aktörlerinden ve kutup başlarından biri olma imkanına sahiptir.\" dedi.",
-    "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-yeni-donemin-oncu-aktorlerinden-biri-olma-imkanina-sahiptir/4165445",
-    "image": "",
-    "published": "2026-12-20 22:22:45"
-  },
-  {
-    "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
-    "summary": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi ile 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi, TBMM Genel Kurulu'nda kabul edildi.",
-    "link": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
-    "image": "",
-    "published": "2026-12-20 21:33:29"
-  },
-  {
-    "title": "İsrail Savunma Bakanının, Mladenov ve Blair'den Hamas'ın 3 ay içinde silahsızlandırılmasını istediği bildirildi",
-    "summary": "İsrail Savunma Bakanı Avigdor Liberman, 3 ay içinde Hamas'ın silahsızlandırılmaması halinde İsrail'in \"elindeki tüm imkanları kullanma\" tehdidinde bulundu",
-    "link": "https://www.aa.com.tr/tr/dunya/israil-savunma-bakaninin-mladenov-ve-blairden-hamasin-3-ay-icinde-silahsizlandirilmasini-istedigi-bildirildi/4165420",
-    "image": "",
-    "published": "2026-12-20 20:47:01"
-  },
-  {
-    "title": "Filistin destekçileri Londra'da İsrail'e destek verdiği belirtilen işletmelere karşı boykot eylemleri yaptı",
-    "summary": "İngiltere'nin başkenti Londra'da bir araya gelen Filistin destekçileri, İsrail'e destek verdiğini öne sürdükleri işletmelerin önünde boykot çağrısıyla eylemler yaptı.",
-    "link": "https://www.aa.com.tr/tr/dunya/filistin-destekcileri-londrada-israile-destek-verdigi-belirtilen-isletmelere-karsi-boykot-eylemleri-yapti/4165414",
-    "image": "",
-    "published": "2026-12-20 20:35:07"
-  },
-  {
-    "title": "ABD Senatosu, çiplerle ilgili yasa tasarılarını kabul etti",
-    "summary": "ABD Senatosu, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü yasa tasarısını kabul etti.",
-    "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti/4165411",
-    "image": "",
-    "published": "2026-12-20 20:28:29"
-  },
-  {
-    "title": "LaLiga'da Getafe, uzatmalarda Enes Ünal'ın penaltı golüyle kazandı",
-    "summary": "İspanya Birinci Futbol Ligi'nin (LaLiga) 17. haftasında Getafe, milli oyuncu Enes Ünal'ın uzatmalardaki penaltı golüyle Levante'yi 1-0 yendi.",
-    "link": "https://www.aa.com.tr/tr/spor/laligada-getafe-uzatmalarda-enes-unalin-penalti-goluyle-kazandi/4165403",
-    "image": "",
-    "published": "2026-12-20 19:51:33"
-  },
-  {
-    "title": "Burdur'da dağda mahsur kalan 3 genç kurtarıldı",
-    "summary": "Burdur'da dağda mahsur kalan 3 genç ekiplerin 9 saatlik çalışmasıyla kurtarıldı.",
-    "link": "https://www.aa.com.tr/tr/gundem/burdurda-dagda-mahsur-kalan-3-genc-kurtarildi/4165390",
-    "image": "",
-    "published": "2026-12-20 19:12:57"
   }
 ]
