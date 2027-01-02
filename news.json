@@ -1,5 +1,61 @@
 [
   {
+    "title": "Kapadokya'da 60 sıcak hava balonu \"Gazze\" için havalandı",
+    "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni yılın ilk gününde Kapadokya'da 60 sıcak hava balonunun Filistin halkıyla dayanışma amacıyla havalandığını bildirdi.",
+    "link": "https://www.aa.com.tr/tr/gundem/kapadokyada-60-sicak-hava-balonu-gazze-icin-havalandi/4179347",
+    "image": "",
+    "published": "2027-01-02 07:54:21"
+  },
+  {
+    "title": "Ardahan'ın Göle ilçesi sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri oldu",
+    "summary": "Ardahan'ın Göle ilçesi, gece sıfırın altında 26,9 dereceyle Türkiye'nin en soğuk yeri olarak kayıtlara geçti.",
+    "link": "https://www.aa.com.tr/tr/gundem/ardahanin-gole-ilcesi-sifirin-altinda-26-9-dereceyle-turkiyenin-en-soguk-yeri-oldu/4179328",
+    "image": "",
+    "published": "2027-01-02 07:48:38"
+  },
+  {
+    "title": "AKINCI'dan MORFOZ XR ile tam isabet",
+    "summary": "Baykar tarafından milli ve özgün olarak geliştirilen AKINCI Taarruzi İnsansız Hava Aracı (TİHA), yeni yıla kuvvet çarpanı olacak kritik bir test başarısıyla başladı.",
+    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/akincidan-morfoz-xr-ile-tam-isabet/4179300",
+    "image": "",
+    "published": "2027-01-02 07:33:55"
+  },
+  {
+    "title": "Lübnan Cumhurbaşkanı Avn'dan ülkesinin bölgedeki çatışmalara sürüklenmemesi çağrısı",
+    "summary": "Lübnan Cumhurbaşkanı Joseph Avn, ABD ve İsrail'in İran'a yönelik saldırılarının ardından ülkesinin bölgedeki çatışmalara sürüklenmesine izin verilmemesi çağrısında bulundu.",
+    "link": "https://www.aa.com.tr/tr/dunya/lubnan-cumhurbaskani-avndan-ulkesinin-bolgedeki-catismalara-suruklenmemesi-cagrisi/4179311",
+    "image": "",
+    "published": "2027-01-02 07:38:17"
+  },
+  {
+    "title": "ABD istihbarat raporunda İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye çalıştığı öne sürüldü",
+    "summary": "ABD'de gizliliği kaldırılan istihbarat raporunda İran'ın kimyasal ve biyolojik silah kapasitesini geliştirmeye yönelik çalışmalarını sürdürdüğü iddia edildi.",
+    "link": "https://www.aa.com.tr/tr/dunya/abd-istihbarat-raporunda-iranin-kimyasal-ve-biyolojik-silah-kapasitesini-gelistirmeye-calistigi-one-suruldu/4179304",
+    "image": "",
+    "published": "2027-01-02 07:36:27"
+  },
+  {
+    "title": "NBA'de Rockets, Alperen Şengün'ün 21 sayı attığı maçta Mavericks'e yenildi",
+    "summary": "Amerikan Basketbol Ligi'nde (NBA) milli oyuncu Alperen Şengün'ün 21 sayı attığı maçta Houston Rockets, konuk ettiği Dallas Mavericks'e 114-104 yenildi.",
+    "link": "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-21-sayi-attigi-macta-maverickse-yenildi-/4179291",
+    "image": "",
+    "published": "2027-01-02 07:29:14"
+  },
+  {
+    "title": "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı",
+    "summary": "ABD, İran'a yeniden saldırı başlatmasının ardından Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkararak bölgedeki diplomatlarına güvenli yerlerden ayrılmamaları talimatını verdi.",
+    "link": "https://www.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283",
+    "image": "",
+    "published": "2027-01-02 07:25:20"
+  },
+  {
+    "title": "AK Parti Sözcüsü Çelik'ten İsrail'in Gazze'ye yönelik saldırılarına tepki",
+    "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Gazze'de kadınlara, çocuklara ve masum sivillere yapılan saldırıları lanetlediklerini belirtti.",
+    "link": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-gazzeye-yonelik-saldirilarina-tepki/4179249",
+    "image": "",
+    "published": "2027-01-02 07:12:02"
+  },
+  {
     "title": "Kadın basketbol derbisindeki olayların \"cezaları\" açıklandı",
     "summary": "Türkiye Basketbol Federasyonu (TBF) Disiplin Kurulu, Galatasaray Çağdaş Faktoring ve Fenerbahçe Tarfin'e 5'er maç seyircisiz oynama ve 4 milyon 525'er bin lira lira para cezası verdi.",
     "link": "https://www.aa.com.tr/tr/spor/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi/4178264",
@@ -12,61 +68,5 @@
     "link": "https://www.aa.com.tr/tr/dunya/tayvan-lideri-lai-kendilerini-cin-ile-ozdeslestiren-trumpa-tepki-gosterdi/4178254",
     "image": "",
     "published": "2027-01-01 18:21:53"
-  },
-  {
-    "title": "Bakan Çiftçi, Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat verdi",
-    "summary": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesinin memur alımına ilişkin iddiaların incelenmesi için talimat verdiğini bildirdi.",
-    "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-verdi/4178253",
-    "image": "",
-    "published": "2027-01-01 18:17:35"
-  },
-  {
-    "title": "Axios: Trump, 2027'nin ilk gününde İsrail Başbakanı Eisenkot ile İran konusunu görüştü",
-    "summary": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
-    "link": "https://www.aa.com.tr/tr/dunya/axios-trump-2027nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu/4178250",
-    "image": "",
-    "published": "2027-01-01 18:03:02"
-  },
-  {
-    "title": "A Milli Kadın Voleybol Takımı \"dünyanın en iyi 9. takımı\"",
-    "summary": "Türkiye A Milli Kadın Voleybol Takımı, Uluslararası Spor Basını Birliği'nin (AIPS) 2026 yılı oylamasında yılın takımları kategorisinde 9. oldu.",
-    "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-voleybol-takimi-dunyanin-en-iyi-9-takimi/4178231",
-    "image": "",
-    "published": "2027-01-01 17:18:21"
-  },
-  {
-    "title": "İstanbul Havalimanı'nda üzerinde 4 kilo 112 gram uyuşturucu ele geçirilen zanlı gözaltına alındı",
-    "summary": "İstanbul Havalimanı'nda üst aramasında korse yeleğe gizlenmiş 4 kilo 112 gram uyuşturucu ele geçirilen şüpheli gözaltına alındı.",
-    "link": "https://www.aa.com.tr/tr/gundem/istanbul-havalimaninda-uzerinde-4-kilo-112-gram-uyusturucu-ele-gecirilen-zanli-gozaltina-alindi/4178220",
-    "image": "",
-    "published": "2027-01-01 17:03:08"
-  },
-  {
-    "title": "Ankete göre, İsraillilerin yüzde 70'i ülkede iç çatışmadan endişe duyuyor",
-    "summary": "İsrail'de yapılan kamuoyu araştırmasına göre, İsraillilerin yüzde 70'i Gadi Eisenkot hükümetinin destekçileri ile muhalifleri arasında geniş çaplı şiddet olayları çıkmasından ve iç çatışmadan endişe duyuyor.",
-    "link": "https://www.aa.com.tr/tr/dunya/ankete-gore-israillilerin-yuzde-70i-ulkede-ic-catismadan-endise-duyuyor/4178226",
-    "image": "",
-    "published": "2027-01-01 17:15:24"
-  },
-  {
-    "title": "Küba Devlet Başkanı Diaz-Canel \"en ağır tehdit ve riskler altında\" olduklarını belirtti",
-    "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD saldırısının ardından \"en ağır tehdit ve riskler altında\" olduklarını belirterek Devrim'in 68'inci yıl dönümünü kutladı.",
-    "link": "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altinda-olduklarini-belirtti/4178221",
-    "image": "",
-    "published": "2027-01-01 17:05:25"
-  },
-  {
-    "title": "İsrail’in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda 20 kişi hayatını kaybetti",
-    "summary": "İsrail’in yeni yılın ilk gününde Gazze'ye düzenlediği saldırılarda hayatını kaybeden Filistinlilerin sayısı 20'ye yükseldi.",
-    "link": "https://www.aa.com.tr/tr/dunya/israil-in-yeni-yilin-ilk-gununde-gazzeye-duzenledigi-saldirilarda-20-kisi-hayatini-kaybetti/4178210",
-    "image": "",
-    "published": "2027-01-01 16:52:47"
-  },
-  {
-    "title": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
-    "summary": "Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf zincirler arası köprü hizmeti sağlayıcısı Relay Protocol'de yaşanan güvenlik olayı nedeniyle bu platform tarafından sağlanan işlem rotasını devre dışı bıraktığını duyurdu.",
-    "link": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
-    "image": "",
-    "published": "2027-01-01 16:18:47"
   }
 ]
